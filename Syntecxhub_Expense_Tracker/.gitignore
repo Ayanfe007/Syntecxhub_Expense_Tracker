@@ -1,0 +1,12 @@
+# Dependencies (never commit these - they can be re-installed with npm install)
+node_modules
+
+# Build output
+dist
+
+# Local environment files
+*.local
+
+# OS junk
+.DS_Store
+Thumbs.db
